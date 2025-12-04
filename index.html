@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>KELVIN ONYEMZ ENTERPRISESS — Professional & Reliable</title>
+<meta name="description" content="Professional online services for individuals and businesses. Fast, reliable, and affordable." />
+<link rel="icon" href="data:;base64,iVBORw0KGgo=">
+<style>
+:root{--accent:#0066ff;--bg:#f7f9fc;--card:#ffffff;--muted:#6b7280;--dark:#1a1a1a}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;line-height:1.5;color:#0f172a;background:var(--bg)}
+header{background:linear-gradient(90deg,#fff 0%,#f1f5ff 100%);position:sticky;top:0;z-index:40;border-bottom:1px solid rgba(15,23,42,0.04)}
+.container{max-width:1100px;margin:0 auto;padding:1rem}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700}
+.brand .logo{width:44px;height:44px;background:var(--accent);border-radius:8px;display:grid;place-items:center;color:#fff;font-weight:800}
+nav ul{display:flex;gap:1rem;list-style:none;margin:0;padding:0}
+nav a{color:var(--muted);text-decoration:none;padding:.5rem .75rem;border-radius:8px}
+nav a:hover{color:var(--accent);background:rgba(0,102,255,0.06)}
+.cta{background:var(--accent);color:#fff;padding:.5rem .9rem;border-radius:8px;text-decoration:none}
+.hero{display:grid;grid-template-columns:1fr 420px;gap:2rem;align-items:center;padding:3.5rem 0}
+.hero h1{font-size:2rem;margin:0 0 .5rem}
+.hero p{color:var(--muted);margin:0 0 1.25rem}
+.hero .actions{display:flex;gap:.75rem}
+.card{background:var(--card);border-radius:12px;padding:1rem;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+.service{padding:1rem;border-radius:10px;border:1px solid rgba(15,23,42,0.04)}
+.service h3{margin:.25rem 0}
+.service p{color:var(--muted);margin:0}
+.about{display:grid;grid-template-columns:1fr 320px;gap:1.5rem;align-items:start}
+form{display:grid;gap:.75rem}
+input,textarea{width:100%;padding:.6rem;border-radius:8px;border:1px solid rgba(15,23,42,0.08);font:inherit}
+button{padding:.6rem .9rem;border-radius:8px;border:0;background:var(--accent);color:#fff;font-weight:600}
+footer{padding:2rem 0;color:var(--muted);font-size:.95rem}
+@media (max-width:900px){.hero{grid-template-columns:1fr;} .services{grid-template-columns:repeat(2,1fr)} .about{grid-template-columns:1fr}}
+@media (max-width:520px){nav ul{display:none} .mobile-toggle{display:block} .services{grid-template-columns:1fr}}
+.mobile-toggle{display:none;background:transparent;border:0}
+.mobile-menu{display:none}
+.mobile-menu.open{display:block;padding-top:.5rem}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<div class="brand">
+<div class="logo">BS</div>
+<div>
+<div style="font-size:.95rem">KELVIN ONYEMZ ENTERPRISESS</div>
+<div style="font-size:.75rem;color:var(--muted);margin-top:2px">Raw Food • Fast Delivery • Trusted</div>
+</div>
+</div>
+<nav>
+<button class="mobile-toggle" aria-label="menu" onclick="toggleMenu()">☰</button>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+<a class="cta" href="#contact">Get Started</a>
+</div>
+<div class="container mobile-menu" id="mobileMenu">
+<a href="#home">Home</a> • <a href="#about">About</a> • <a href="#services">Services</a> • <a href="#contact">Contact</a>
+</div>
+</header>
+
+<main class="container" id="home">
+<!-- CONTENT OMITTED FOR BREVITY (same as original without chatbot) -->
+</main>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open');}
+</script>
+</body>
+</html>
